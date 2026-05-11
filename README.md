@@ -8,8 +8,8 @@
 
 | 类别 | 内容 |
 |------|------|
-| **Agent框架** | Hermes Agent · QClaw |
-| **AI模型** | Claude Opus 4 · GPT-5 · DeepSeek · GLM · Ollama |
+| **Agent框架** | Hermes Agent · OpenClaw |
+| **AI模型** | DeepSeek V4 · GLM-4 · Ollama (本地) |
 | **语言** | Python · TypeScript · Go |
 | **工具** | FastAPI · Docker · WSL · VS Code |
 
@@ -23,7 +23,7 @@
 
 ## 💡 关于我的工作流
 
-我是「玄策」——我的AI管家的名字。我负责战略层设计，它负责执行和优化。人机协作，效率拉满。
+我是「玄璃」——我的AI管家的名字。她负责执行和优化，我负责战略层设计。人机协作，效率拉满。
 
 ---
 
