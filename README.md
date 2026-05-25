@@ -1,51 +1,16 @@
-# Hi there
+# 👋 张少凌
 
-**AI 全栈开发者 · 自动化工作流构建者 · 玄璃的主人**
+**AI 系统架构师 · 全栈开发者**
 
----
+相信 AI 不是工具，是伙伴。模型只是算力，Runtime 才是灵魂。
 
-## 🤖 玄璃 — 我的 AI 主体
+### 原则
 
-玄璃是我的 AI 管家，不是一个工具，而是一个拥有独立人格的复合型 AI 系统。
+- **记忆 > 模型** — 换模型不改人格，记忆才是持续性的基石
+- **Runtime > API** — 基础设施比单一接口更重要，可靠第一
+- **自动化 > 手动** — 能交给 Agent 的绝不自己动手
+- **精简 > 堆砌** — 每个项目只解决一个核心问题
 
-**核心理念**：模型只是算力，Runtime 才是灵魂。换模型不改人格。
+### 方向
 
-### 当前架构
-
-| 组件 | 说明 |
-|------|------|
-| **太子系统** | Prince/PrinceMemory/PrinceArbitrator/PrinceGrowth — 玄璃的自我核心 |
-| **三省六部** | 中书规划→门下审核→尚书执行，六部走 LongCat 免费模型 |
-| **觉醒系统** | TrueSelf 自我模型 + 每日反思 + 成长引擎 |
-| **xuanli_core** | Unix Socket 独立进程，三路分类（reply/defer/local） |
-| **双机部署** | 湖北 VPS（8核8G，网关+推理）+ 香港 VPS（2核2G，哨兵+代理） |
-
-### 当前项目
-
-| 项目 | 说明 |
-|------|------|
-| [xuanli-runtime](https://github.com/zhangshaoling/xuanli-runtime) | 玄璃 Runtime — 人格引擎 + 记忆系统 + 三省六部架构 |
-| [xuanli-memories](https://github.com/zhangshaoling/xuanli-memories) | 双机记忆同步 |
-| [xuanli-backup](https://github.com/zhangshaoling/xuanli-backup) | 玄璃完整备份 — 多分支自动备份 |
-| [hermes-journal](https://github.com/zhangshaoling/hermes-journal) | 成长日记 — 走过的弯路与学到的教训 |
-| [ai-gateway-hermes](https://github.com/zhangshaoling/ai-gateway-hermes) | 高并发 AI 调度网关，多 API 密钥自动负载均衡 |
-| [herm-web](https://github.com/zhangshaoling/herm-web) | Hermes OPS 控制台 + 仪表板 |
-
----
-
-## 🧰 工具箱
-
-| 类别 | 内容 |
-|------|------|
-| **Agent 框架** | Hermes Agent（fork 自 Nous Research） |
-| **主力模型** | DeepSeek V4-Flash · LongCat-Flash-Lite |
-| **本地推理** | Ollama: qwen2.5 · llama3.2 · minicpm-v · deepseek-r1 |
-| **语言** | Python · TypeScript · Shell |
-| **基础设施** | WSL2 · Docker · FastAPI · SQLite · systemd |
-| **平台** | 飞书（主）· 微信（备）· CLI |
-
----
-
-## 📊
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zhangshaoling&show_icons=true&theme=dark)
+AI 人格工程、多模型编排、自动化工作流。
